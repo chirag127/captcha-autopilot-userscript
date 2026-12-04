@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Captcha Autopilot (Turnstile + reCAPTCHA + hCaptcha)
-// @namespace    https://github.com/chirag127/captcha-autopilot-userscript
+// @namespace    https://github.com/chirag127/userscripts
 // @version      1.0.0
 // @description  One script for the three common checkboxes: Cloudflare Turnstile, reCAPTCHA v2 and hCaptcha. Ticks them with fake-trusted pointer events in their frames, calls execute() for invisible widgets, fires token change events. ScriptCat switches, on by default.
 // @author       chirag127

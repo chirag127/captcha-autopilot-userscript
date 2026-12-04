@@ -1,3 +1,5 @@
+> Maintained in [chirag127/captcha-autopilot-userscript](https://github.com/chirag127/captcha-autopilot-userscript). [Install](https://raw.githubusercontent.com/chirag127/captcha-autopilot-userscript/main/captcha-autopilot.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # captcha-autopilot
 
 [⭐ Star this repo ⭐](https://github.com/chirag127/userscripts)
