@@ -1,3 +1,5 @@
+> **Archived.** Merged into [captcha-auto-bypass-userscript](https://github.com/chirag127/captcha-auto-bypass-userscript). [Install the replacement](https://raw.githubusercontent.com/chirag127/captcha-auto-bypass-userscript/main/captcha-auto-bypass.user.js).
+
 > Maintained in [chirag127/captcha-autopilot-userscript](https://github.com/chirag127/captcha-autopilot-userscript). [Install](https://raw.githubusercontent.com/chirag127/captcha-autopilot-userscript/main/captcha-autopilot.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
 
 # captcha-autopilot
